@@ -1,0 +1,2 @@
+# Fairfield ED Connect
+Unofficial educational and benchmarking prototype. Not approved for clinical use. Do not enter patient information. External NCA links may require authorised login. Ask Mark uses local keyword matching only.
